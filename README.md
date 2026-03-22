@@ -1,0 +1,1 @@
+Solved multiple JavaScript exercises on Edabit across different difficulty levels to improve algorithmic thinking and programming skills
